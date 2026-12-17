@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projetos | Vitória Moraes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ORGANIZAÇÃO DA PÁGINA */
+
+        .pagina-projetos {
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* PERFIL */
+
+        .perfil-projetos {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .foto-projetos {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--azul-medio);
+            margin-bottom: 15px;
+        }
+
+        .perfil-projetos h1 {
+            color: var(--azul-escuro);
+        }
+
+        .descricao-projetos {
+            color: var(--azul-texto);
+        }
+
+        /* CONTEÚDO */
+
+        .conteudo-projetos {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.82);
+            border: 1px solid var(--borda);
+            border-radius: 18px;
+            box-shadow: 0 8px 24px rgba(52, 91, 135, 0.08);
+        }
+
+        .titulo-projetos {
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .subtitulo-projetos {
+            text-align: center;
+            color: var(--azul-texto);
+            margin-bottom: 25px;
+        }
+
+        /* CARD */
+
+        .lista-projetos {
+            display: flex;
+            justify-content: center;
+        }
+
+        .card-projeto {
+            width: 100%;
+            max-width: 520px;
+            overflow: hidden;
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            background: var(--branco);
+        }
+
+        .info-projeto {
+            padding: 25px;
+        }
+
+        .info-projeto h3 {
+            color: var(--azul-escuro);
+            margin-bottom: 12px;
+        }
+
+        .info-projeto p {
+            color: var(--azul-texto);
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        /* TECNOLOGIAS */
+
+        .tecnologias {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 22px;
+        }
+
+        .tecnologias span {
+            padding: 6px 12px;
+            border: 1px solid var(--borda);
+            border-radius: 7px;
+            background: var(--azul-fundo);
+            color: var(--azul-escuro);
+            font-size: 0.85rem;
+        }
+
+        /* BOTÕES */
+
+        .botoes-projeto {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .botao-projeto {
+            display: inline-block;
+            padding: 10px 15px;
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            background: var(--azul-claro);
+            color: var(--azul-escuro);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.2s ease;
+        }
+
+        .botao-projeto:hover {
+            background: var(--azul-medio);
+            transform: translateY(-2px);
+        }
+
+        /* VOLTAR */
+
+        .voltar-projetos {
+            display: block;
+            width: fit-content;
+            margin: 28px auto 0;
+            color: var(--azul-escuro);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .voltar-projetos:hover {
+            text-decoration: underline;
+        }
+
+        /* CELULARES */
+
+        @media (max-width: 600px) {
+
+            .pagina-projetos {
+                padding: 25px 15px;
+            }
+
+            .conteudo-projetos {
+                padding: 22px 16px;
+            }
+
+            .info-projeto {
+                padding: 20px;
+            }
+
+            .botoes-projeto {
+                flex-direction: column;
+            }
+
+            .botao-projeto {
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main class="pagina-projetos">
+
+        <!-- PERFIL -->
+
+        <header class="perfil-projetos">
+
+            <img
+                src="Vih moraes.jpeg"
+                alt="Foto de Vitória Moraes"
+                class="foto-projetos"
+            >
+
+            <h1>Vitória Moraes</h1>
+
+            <p class="descricao-projetos">
+                Desenvolvedora aprendiz Front-end no Programa Trilhas
+            </p>
+
+        </header>
+
+        <!-- PROJETOS -->
+
+        <section class="conteudo-projetos">
+
+            <h2 class="titulo-projetos">
+                Meus projetos
+            </h2>
+
+            <p class="subtitulo-projetos">
+                Projetos desenvolvidos durante minha jornada de aprendizado em tecnologia.
+            </p>
+
+            <div class="lista-projetos">
+
+                <article class="card-projeto">
+
+                    <div class="info-projeto">
+
+                        <h3>🍒 Cherry To-Do List</h3>
+
+                        <p>
+                            Aplicação web de gerenciamento de tarefas
+                            desenvolvida para auxiliar na organização
+                            pessoal e no acompanhamento de atividades diárias.
+                        </p>
+
+                        <div class="tecnologias">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="botoes-projeto">
+
+                            <a
+                                href="https://mvitoria1241-bit.github.io/Cherry-List/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="botao-projeto"
+                            >
+                                Acessar projeto ↗
+                            </a>
+
+                            <a
+                                href="https://github.com/mvitoria1241-bit/Cherry-List"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="botao-projeto"
+                            >
+                                Código no GitHub ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- VOLTAR -->
+
+        <a href="index.html" class="voltar-projetos">
+            ← Voltar para o início
+        </a>
+
+    </main>
+
+</body>
+</html>
